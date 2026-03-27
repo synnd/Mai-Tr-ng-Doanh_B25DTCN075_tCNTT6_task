@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toast Notification System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="title">K25_CNTT_HN</h1>
+        <h2 class="subtitle">Toast Notification<br>System</h2>
+
+        <div class="demo-box">
+            <div class="demo-header">
+                <span class="dot"></span> LIVE DEMO - TRIGGER TOASTS
+            </div>
+            <div class="buttons-grid">
+                <button class="btn btn-success" onclick="createToast('success')">
+                    <i class="fa-regular fa-circle-check"></i> Success
+                </button>
+                <button class="btn btn-error" onclick="createToast('error')">
+                    <i class="fa-regular fa-circle-xmark"></i> Error
+                </button>
+                <button class="btn btn-info" onclick="createToast('info')">
+                    <i class="fa-solid fa-circle-info"></i> Info
+                </button>
+                <button class="btn btn-warning" onclick="createToast('warning')">
+                    <i class="fa-solid fa-triangle-exclamation"></i> Warning
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
